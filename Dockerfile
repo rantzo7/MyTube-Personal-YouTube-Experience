@@ -5,7 +5,7 @@ FROM python:3.9-slim-buster
 WORKDIR /app
 
 # Install system dependencies, including ffmpeg
-RUN apt-get update && apt-get install -y \
+RUN sleep 5 && apt-get update && apt-get install -y \
     ffmpeg \
     git \
     && rm -rf /var/lib/apt/lists/*
